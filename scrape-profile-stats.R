@@ -7,11 +7,11 @@ gscholar_link <- "https://scholar.google.com/citations?user=2GYttqUAAAAJ&hl=en"
 # These fallback values will be used when they cannot be extracted from existing SVG files or scraped from websites
 total_followers_fallback <- "60.9k"
 substack_formatted_fallback <- "1.7k"
-citations_formatted_fallback <- "11.5k"
+citations_formatted_fallback <- "11.6k"
 
 # Numbers for X and LinkedIn need to be updated manually
 twitter_followers <- "10.2k"
-linkedin_followers <- "28.1k"
+linkedin_followers <- "28.8k"
 
 # Helper function to create HTTP GET request with browser headers
 make_browser_request <- function(url) {
